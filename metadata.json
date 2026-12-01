@@ -1,0 +1,6 @@
+{
+  "name": "KasirNusa POS",
+  "description": "Aplikasi kasir modern dengan manajemen transaksi, stok bahan, multi-pembayaran, mode offline, sinkronisasi Google Drive, serta konfigurasi database cPanel.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
